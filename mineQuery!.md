@@ -15,9 +15,9 @@
 | sugarcane | 甘蔗 | 避免破坏最底部甘蔗 | `/minequery features harvestx.sugarcane {true/false}` | ❌ | [066836e](https://github.com/nitu2003/mineQuery/commit/066836ecacb48db36d218929e5a1aff0250c9dde) |
 | stems | 南瓜梗，西瓜梗 | 避免破坏瓜类作物的梗 | `/minequery features harvestx.stems {true/false}` | ⭕ |  [066836e](https://github.com/nitu2003/mineQuery/commit/066836ecacb48db36d218929e5a1aff0250c9dde) |
 
-### ReSeeding
+### ReSeeding `reseeding`
 
-自动重新播种。
+自动重新播种。__需要手上拿着需要补种的种子。__
 
 [c8b3c33](https://github.com/nitu2003/mineQuery/commit/c8b3c332d08dd65c041ba85d1f042af3636ac791)
 
