@@ -68,3 +68,14 @@ _支持情况详见 HarvestX 表格。_
 | 1 | 只能打村庄召唤的铁傀儡 | `/minequery features not-hit-iron-golem 1` |
 | 2 | 只能打玩家召唤的铁傀儡 | `/minequery features not-hit-iron-golem 2` |
 | 3 | 任何铁傀儡都不能打 | `/minequery features not-hit-iron-golem 3` |
+
+### 不放这个面 `NotPlaceOnFace`
+
+阻止放置方块到错误的面。
+
+[735bc75](https://github.com/nitu2003/mineQuery/commit/735bc757cd6a1d0338d1ddbddb7cfe923f1849e7)
+
+| 指令 | 备注 |
+| --- | --- |
+| `/minequery features not-place-on-face {true/false}` | |
+| `/notplace {direction} {true/false}` | `direction` 为设置的方向，有[up(u), down(d), north(n), south(s), east(e), west(w)]；`true` 为阻止放置 |
